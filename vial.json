@@ -1,0 +1,113 @@
+{
+    "customKeycodes": [
+        {"name": "LANG_TOGGLE", "title": "Switch language", "shortName": "RuEn"},
+        {"name": "FIXED_COLON", "title": "RuEN :", "shortName": "RuEN :"},
+        {"name": "FIXED_SEMICOLON", "title": "RuEN ;", "shortName": "RuEN ;"},
+        {"name": "FIXED_SLASH", "title": "RuEN /", "shortName": "RuEN /"},
+        {"name": "FIXED_BACKSLASH", "title": "RuEN \\", "shortName": "RuEN \\"},
+        {"name": "FIXED_PLUS", "title": "RuEN +", "shortName": "RuEN +"},
+        {"name": "FIXED_MINUS", "title": "RuEN -", "shortName": "RuEN -"},
+        {"name": "FIXED_EQUAL", "title": "RuEN =", "shortName": "RuEN ="},
+        {"name": "FIXED_ASTERISK", "title": "RuEN *", "shortName": "RuEN *"},
+        {"name": "FIXED_QUESTION", "title": "RuEN ?", "shortName": "RuEN ?"},
+        {"name": "FIXED_QUOTE", "title": "RuEN '", "shortName": "RuEN '"},
+        {"name": "FIXED_DQUOTE", "title": "RuEN \"", "shortName": "RuEN \""},
+        {"name": "FIXED_PIPE", "title": "RuEN |", "shortName": "RuEN |"},
+        {"name": "FIXED_TILDE", "title": "RuEN ~", "shortName": "RuEN ~"},
+        {"name": "FIXED_EXCLAM", "title": "RuEN !", "shortName": "RuEN !"},
+        {"name": "FIXED_AT", "title": "RuEN @", "shortName": "RuEN @"},
+        {"name": "FIXED_HASH", "title": "RuEN #", "shortName": "RuEN #"},
+        {"name": "FIXED_DOLLAR", "title": "RuEN $", "shortName": "RuEN $"},
+        {"name": "FIXED_PERCENT", "title": "RuEN %", "shortName": "RuEN %"},
+        {"name": "FIXED_CARET", "title": "RuEN ^", "shortName": "RuEN ^"},
+        {"name": "FIXED_AMP", "title": "RuEN &", "shortName": "RuEN &"},
+        {"name": "FIXED_LPAREN", "title": "RuEN (", "shortName": "RuEN ("},
+        {"name": "FIXED_RPAREN", "title": "RuEN )", "shortName": "RuEN )"},
+        {"name": "FIXED_BACKTICK", "title": "RuEN `", "shortName": "RuEN `"},
+        {"name": "FIXED_UNDERSCORE", "title": "RuEN _", "shortName": "RuEN _"},
+        {"name": "FIXED_LBRACE", "title": "RuEN {", "shortName": "RuEN {"},
+        {"name": "FIXED_RBRACE", "title": "RuEN }", "shortName": "RuEN }"},
+        {"name": "FIXED_LBRACKET", "title": "RuEN [", "shortName": "RuEN ["},
+        {"name": "FIXED_RBRACKET", "title": "RuEN ]", "shortName": "RuEN ]"},
+        {"name": "FIXED_LT", "title": "RuEN <", "shortName": "RuEN <"},
+        {"name": "FIXED_GT", "title": "RuEN >", "shortName": "RuEN >"},
+        {"name": "FIXED_COMMA", "title": "RuEN ,", "shortName": "RuEN ,"},
+        {"name": "FIXED_DOT", "title": "RuEN .", "shortName": "RuEN ."}
+    ],
+    "matrix": {
+        "rows": 10,
+        "cols": 6
+    },
+    "layouts": {
+        "keymap": [
+            [{ "x": 2 }, "0,2", "0,3", { "x": 5.25 }, "5,3", "5,2"],
+            [
+                { "y": -0.75 },
+                "0,0",
+                "0,1",
+                { "x": 2 },
+                "0,4",
+                { "x": 3.25 },
+                "5,4",
+                { "x": 2 },
+                "5,1",
+                "5,0"
+            ],
+            [{ "y": -0.75, "x": 5 }, "0,5", { "x": 1.25 }, "5,5"],
+            [{ "y": -0.5, "x": 2 }, "1,2", "1,3", { "x": 5.25 }, "6,3", "6,2"],
+            [
+                { "y": -0.75 },
+                "1,0",
+                "1,1",
+                { "x": 2 },
+                "1,4",
+                { "x": 3.25 },
+                "6,4",
+                { "x": 2 },
+                "6,1",
+                "6,0"
+            ],
+            [{ "y": -0.75, "x": 5 }, "1,5", { "x": 1.25 }, "6,5"],
+            [{ "y": -0.5, "x": 2 }, "2,2", "2,3", { "x": 5.25 }, "7,3", "7,2"],
+            [
+                { "y": -0.75 },
+                "2,0",
+                "2,1",
+                { "x": 2 },
+                "2,4",
+                { "x": 3.25 },
+                "7,4",
+                { "x": 2 },
+                "7,1",
+                "7,0"
+            ],
+            [{ "y": -0.75, "x": 5 }, "2,5", { "x": 1.25 }, "7,5"],
+            [{ "y": -0.5, "x": 2 }, "3,2", "3,3", { "x": 5.25 }, "8,3", "8,2"],
+            [
+                { "y": -0.75 },
+                "3,0",
+                "3,1",
+                { "x": 2 },
+                "3,4",
+                { "x": 3.25 },
+                "8,4",
+                { "x": 2 },
+                "8,1",
+                "8,0"
+            ],
+            [{ "y": -0.75, "x": 5 }, "3,5", { "x": 1.25 }, "8,5"],
+            [
+                { "y": 0.25, "x": 2.75 },
+                "4,3",
+                "4,4",
+                { "x": 0.25 },
+                "4,5",
+                { "x": 1.25 },
+                "9,5",
+                { "x": 0.25 },
+                "9,4",
+                "9,3"
+            ]
+        ]
+    }
+}
